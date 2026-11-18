@@ -1,0 +1,6 @@
+public class Employee {
+    private String name;
+    private String firstDate;
+    private String departmentName;
+    private String lastDate;
+}
