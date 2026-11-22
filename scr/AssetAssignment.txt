@@ -1,3 +1,8 @@
 public class AssetAssignment {
+    private String firstDate;
+    private String lastDate;
 
+    public void assignAsset() {
+
+    }
 }
