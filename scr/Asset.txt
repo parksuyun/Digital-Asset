@@ -1,2 +1,18 @@
 public class Asset {
+    private String assetName;
+    private int serialNumber;
+    private String purchaseDate;
+    private int purchasePrice;
+
+    public Asset(String assetName) {
+
+    }
+
+    public Asset() {
+
+    }
+
+    public void registerAsset() {
+
+    }
 }
