@@ -1,6 +1,9 @@
 public class Employee {
-    private String name;
-    private String firstDate;
+    private String employeeName;
     private String departmentName;
-    private String lastDate;
+    private String employeeEmail;
+
+    public void requestAsset() {
+
+    }
 }
