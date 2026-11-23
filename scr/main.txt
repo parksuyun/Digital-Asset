@@ -1,5 +1,8 @@
 public class Main {
     public static void main(String[] args) {
-
+        Asset asset = new Asset();
+        Employee employee = new Employee();
+        AssetAssignment assetAssignment = new AssetAssignment();
+        
     }
 }
