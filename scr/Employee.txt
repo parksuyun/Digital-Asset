@@ -3,7 +3,24 @@ public class Employee {
     private String departmentName;
     private String employeeEmail;
 
-    public void requestAsset() {
+    public Employee() {
+        employeeName = " ";
+        departmentName = " ";
+        employeeEmail = " ";
+    }
+
+    public Employee(String employeeName, String departmentName, String employeeEmail) {
+        this.employeeName = employeeName;
+        this.departmentName = departmentName;
+        this.employeeEmail = employeeEmail;
+    }
+
+    public void canRequestAsset() {
 
     }
+
+    public void receiveAsset() {
+
+    }
+
 }
