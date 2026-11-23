@@ -4,15 +4,29 @@ public class Asset {
     private String purchaseDate;
     private int purchasePrice;
 
-    public Asset(String assetName) {
-
+    public Asset() {
+        assetName = " ";
+        serialNumber = 0;
+        purchaseDate = " ";
+        purchasePrice = 0;
     }
 
-    public Asset() {
-
+    public Asset(String assetName, int serialNumber, String purchaseDate, int purchasePrice) {
+        this.assetName = assetName;
+        this.serialNumber = serialNumber;
+        this.purchaseDate = purchaseDate;
+        this.purchasePrice = purchasePrice;
     }
 
     public void registerAsset() {
+
+    }
+
+    public void checkMoney() {
+
+    }
+
+    public void assetAvailable() {
 
     }
 }
