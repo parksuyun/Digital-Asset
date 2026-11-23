@@ -2,7 +2,25 @@ public class AssetAssignment {
     private String firstDate;
     private String lastDate;
 
+    public AssetAssignment() {
+        firstDate = " ";
+        lastDate = " ";
+    }
+
+    public AssetAssignment(String firstDate, String lastDate) {
+        this.firstDate = firstDate;
+        this.lastDate = lastDate;
+    }
+
     public void assignAsset() {
+
+    }
+
+    public void returnAsset() {
+
+    }
+
+    public void getAssignmentHistory() {
 
     }
 }
