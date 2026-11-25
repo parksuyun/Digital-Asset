@@ -27,6 +27,9 @@ public class Asset {
     }
 
     public void assetAvailable() {
-
+        if(inventory == 0) {
+            System.out.println("재고가 없습니다.");
+            return;
+        }
     }
 }
