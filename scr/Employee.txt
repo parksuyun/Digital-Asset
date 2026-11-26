@@ -26,6 +26,12 @@ public class Employee {
         }
     }
 
+    public String setEmployeeName() {
+        return employeeName;
+    }
+    public String setDepartmentName() {
+        return departmentName;
+    }
 
     public void receiveAsset() {
 
