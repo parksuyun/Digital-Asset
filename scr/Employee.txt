@@ -26,10 +26,10 @@ public class Employee {
         }
     }
 
-    public String setEmployeeName() {
+    public String getEmployeeName() {
         return employeeName;
     }
-    public String setDepartmentName() {
+    public String getDepartmentName() {
         return departmentName;
     }
 
