@@ -12,8 +12,14 @@ public class AssetAssignment {
         this.lastDate = lastDate;
     }
 
-    public void assignAsset() {
+    public void assignAsset(Employee employee) {
+        if (employee == null) {
+            System.out.println("직원 이름이 비워있습니다.");
+            return;
+        }
 
+       String employeeName = employee.getEmployeeName();
+       String departmentName = employee.getDepartmentName();
     }
 
     public void returnAsset() {
