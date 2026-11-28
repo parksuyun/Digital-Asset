@@ -22,8 +22,15 @@ public class Asset {
 
     }
 
-    public void checkMoney() {
-
+    public int checkMoney(int totalPrice) {
+        if(purchasePrice > totalPrice) {
+            System.out.println("보유 금액이 부족합니다.");
+            return 0;
+        } 
+        else if (purchasePrice <= totalPrice) {
+            totalPrice -= purchasePrice;
+            return totalPrice;
+        }
     }
 
     public void assetAvailable() {
