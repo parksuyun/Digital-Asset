@@ -18,6 +18,11 @@ public class AssetAssignment {
             return;
         }
 
+        if (asset == null) {
+            System.out.println("배정 자산이 없습니다.");
+            return;
+        }
+
        String employeeName = employee.getEmployeeName();
        String departmentName = employee.getDepartmentName();
     }
