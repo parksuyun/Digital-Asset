@@ -23,6 +23,11 @@ public class AssetAssignment {
             return;
         }
 
+       if (!employee.canRequestAsset(companyEmployee)) {
+            System.out.println("신청 자격을 만족하지 못했습니다.");
+            return;
+        }
+
        String employeeName = employee.getEmployeeName();
        String departmentName = employee.getDepartmentName();
     }
