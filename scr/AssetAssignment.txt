@@ -28,6 +28,11 @@ public class AssetAssignment {
             return;
         }
 
+       if(asset.isAssetAvailable(inventy) == 0) {
+            System.out.println("사용할 수 없는 자산입니다.");
+            return;
+        }
+
        String employeeName = employee.getEmployeeName();
        String departmentName = employee.getDepartmentName();
     }
