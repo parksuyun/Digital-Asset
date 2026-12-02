@@ -33,6 +33,11 @@ public class Employee {
         return departmentName;
     }
 
+    public void requestAsset(String assetName) {
+        System.out.println(employeeName + "이" + assetName + "을 요청합니다.");
+        return;
+    }
+
     public void receiveAsset() {
 
     }
