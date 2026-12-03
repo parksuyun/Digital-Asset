@@ -19,7 +19,10 @@ public class Asset {
     }
 
     public void registerAsset() {
-
+        System.out.println("이름: " + assetName );
+        System.out.println("일련번호: " + serialNumber );
+        System.out.println("구매일자: " + purchaseDate );
+        System.out.println("구매금액: " + purchasePrice );
     }
 
     public int checkMoney(int totalPrice) {
