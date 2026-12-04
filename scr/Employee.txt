@@ -38,8 +38,8 @@ public class Employee {
         return;
     }
 
-    public void receiveAsset() {
-
+    public void receiveAsset(String firstDate, String assetName) {
+        System.out.println(employeeName + "이 " + firstDate + "에 " + assetName + "을 배정받았습니다.");
     }
 
 }
