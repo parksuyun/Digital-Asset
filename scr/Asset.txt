@@ -18,6 +18,10 @@ public class Asset {
         this.purchasePrice = purchasePrice;
     }
 
+    public String getAssetName() {
+        return assetName;
+    }
+
     public void registerAsset() {
         System.out.println("이름: " + assetName );
         System.out.println("일련번호: " + serialNumber );

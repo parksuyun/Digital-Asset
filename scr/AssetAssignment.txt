@@ -12,7 +12,7 @@ public class AssetAssignment {
         this.lastDate = lastDate;
     }
 
-    public void assignAsset(Employee employee) {
+    public void assignAsset(Employee employee, Asset asset, boolean companyEmployee, int inventory) {
         if (employee == null) {
             System.out.println("직원 이름이 비워있습니다.");
             return;
@@ -28,13 +28,15 @@ public class AssetAssignment {
             return;
         }
 
-       if(asset.isAssetAvailable(inventy) == 0) {
+       if(asset.isAssetAvailable(inventory) == 0) {
             System.out.println("사용할 수 없는 자산입니다.");
             return;
         }
 
        String employeeName = employee.getEmployeeName();
        String departmentName = employee.getDepartmentName();
+       String assetName = asset.getAssetName();
+
     }
 
     public void returnAsset() {
