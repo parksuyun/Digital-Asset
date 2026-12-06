@@ -37,6 +37,9 @@ public class AssetAssignment {
        String departmentName = employee.getDepartmentName();
        String assetName = asset.getAssetName();
 
+       int remainingInventory = inventory - 1;
+       System.out.println("남은 자산의 개수는 " + remainingInventory);
+
     }
 
     public void returnAsset() {
