@@ -40,6 +40,8 @@ public class AssetAssignment {
        int remainingInventory = inventory - 1;
        System.out.println("남은 자산의 개수는 " + remainingInventory);
 
+       System.out.println(departmentName + "의 " + employeeName + "에 " + assetName + "을 배정합니다.");
+
     }
 
     public void returnAsset() {
