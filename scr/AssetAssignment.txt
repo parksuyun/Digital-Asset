@@ -44,8 +44,13 @@ public class AssetAssignment {
 
     }
 
-    public void returnAsset() {
-
+    public void returnAsset(Employee employee, Asset asset, int inventory) {
+       if (employee == null) {
+            System.out.println("직원 이름이 비워있습니다.");
+            return;
+       }
+       System.out.println(employee + "가 " + asset + "을 " + lastDate + "에 반납합니다.");
+       int remainingInventory = inventory + 1;
     }
 
     public void getAssignmentHistory() {
