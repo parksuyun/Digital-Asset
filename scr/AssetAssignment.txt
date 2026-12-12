@@ -50,6 +50,10 @@ public class AssetAssignment {
             return;
         }
 
+       if (employee.getEmployeeEmail() == null) {
+            return;
+        }
+
         String employeeName = employee.getEmployeeName();
         String departmentName = employee.getDepartmentName();
         String assetName = asset.getAssetName();
